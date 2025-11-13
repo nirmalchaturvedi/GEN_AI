@@ -1,0 +1,25 @@
+
+[2025-11-13 02:38:31] 65 year old female admitted with pneumonia and discharged home after antibiotic therapy
+Using the following hospital records: A M patient aged 70 or Older was admitted to Brooklyn Hospital Center - Downtown Campus hospital in Kings, New York City. The primary diagnosis was PNEUMONIA (EXCEPT THAT CAUSED BY TUBERCULOSIS) and the main procedure performed was Unknown. The patient was admitted via Emergency route, stayed for 4 days, and was discharged to Home or Self Care. The treatment cost was 9,136.52 USD, and insurance was covered under Medicare. A F patient aged 50 to 69 was admitted to New York Community Hospital of Brooklyn, Inc hospital in Kings, New York City. The primary diagnosis was PNEUMONIA (EXCEPT THAT CAUSED BY TUBERCULOSIS) and the main procedure performed was NON-INVASIVE VENTILATION. The patient was admitted via Emergency route, stayed for 6 days, and was discharged to Home w/ Home Health Services. The treatment cost was 22,934.69 USD, and insurance was covered under Medicare.
+--------------------------------------------------------------------------------
+
+[2025-11-13 08:39:38]
+Input: 70 year old female admitted with pneumonia and discharged home after antibiotic therapy
+
+Summary:
+Using the following hospital records: A M patient aged 70 or Older was admitted to Brooklyn Hospital Center - Downtown Campus hospital in Kings, New York City. The primary diagnosis was PNEUMONIA (EXCEPT THAT CAUSED BY TUBERCULOSIS) and the main procedure performed was Unknown. The patient was admitted via Emergency route, stayed for 4 days, and was discharged to Home or Self Care. The treatment cost was 9,136.52 USD, and insurance was covered under Medicare. A F patient aged 50 to 69 was admitted to New York Community Hospital of Brooklyn, Inc hospital in Kings, New York City. The primary diagnosis was PNEUMONIA (EXCEPT THAT CAUSED BY TUBERCULOSIS) and the main procedure performed was NON-INVASIVE VENTILATION. The patient was admitted via Emergency route, stayed for 6 days, and was discharged to Home w/ Home Health Services. The treatment cost was 22,934.69 USD, and insurance was covered under Medicare.
+--------------------------------------------------------------------------------
+
+[2025-11-13 09:19:40]
+Input: 70 year old female admitted with pneumonia and discharged home after antibiotic therapy
+
+Summary:
+Using the following hospital records: A M patient aged 70 or Older was admitted to Brooklyn Hospital Center - Downtown Campus hospital in Kings, New York City. The primary diagnosis was PNEUMONIA (EXCEPT THAT CAUSED BY TUBERCULOSIS) and the main procedure performed was Unknown. The patient was admitted via Emergency route, stayed for 4 days, and was discharged to Home or Self Care. The treatment cost was 9,136.52 USD, and insurance was covered under Medicare. A F patient aged 50 to 69 was admitted to New York Community Hospital of Brooklyn, Inc hospital in Kings, New York City. The primary diagnosis was PNEUMONIA (EXCEPT THAT CAUSED BY TUBERCULOSIS) and the main procedure performed was NON-INVASIVE VENTILATION. The patient was admitted via Emergency route, stayed for 6 days, and was discharged to Home w/ Home Health Services. The treatment cost was 22,934.69 USD, and insurance was covered under Medicare.
+--------------------------------------------------------------------------------
+
+[2025-11-13 09:33:37]
+Input: 70 year old female admitted with pneumonia and discharged home after antibiotic therapy
+
+Summary:
+Using the following hospital records: A M patient aged 70 or Older was admitted to Brooklyn Hospital Center - Downtown Campus hospital in Kings, New York City. The primary diagnosis was PNEUMONIA (EXCEPT THAT CAUSED BY TUBERCULOSIS) and the main procedure performed was Unknown. The patient was admitted via Emergency route, stayed for 4 days, and was discharged to Home or Self Care. The treatment cost was 9,136.52 USD, and insurance was covered under Medicare. A F patient aged 50 to 69 was admitted to New York Community Hospital of Brooklyn, Inc hospital in Kings, New York City. The primary diagnosis was PNEUMONIA (EXCEPT THAT CAUSED BY TUBERCULOSIS) and the main procedure performed was NON-INVASIVE VENTILATION. The patient was admitted via Emergency route, stayed for 6 days, and was discharged to Home w/ Home Health Services. The treatment cost was 22,934.69 USD, and insurance was covered under Medicare.
+--------------------------------------------------------------------------------
